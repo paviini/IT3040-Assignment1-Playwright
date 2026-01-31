@@ -23,7 +23,7 @@ const TEST_DATA = {
       tcId: 'Pos_Fun_001',
       name: 'Simple future tense statement',
       input: 'api adha havasa pansal yanavaa',
-      expected: 'අපි අද හවස පාසල් යනවා',
+      expected: 'අපි අද හවස පන්සල් යනවා',
       category: 'Daily language usage',
       grammar: 'Simple sentence',
       length: 'S'
