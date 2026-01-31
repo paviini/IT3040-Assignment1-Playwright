@@ -1,9 +1,9 @@
 # Git Repository Setup Instructions
 
 ## Repository Link
-[Your GitHub repository URL will go here after you upload this project]
+https://github.com/paviini
 
-Example: https://github.com/yourusername/swift-translator-tests
+
 
 ## How to Create and Upload to GitHub
 
